@@ -81,61 +81,61 @@ The global **Virtual Infrastructure Manager** market is valued at **$4.7 billion
 
 
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
 
   Real-time performance monitoring (GPL-3.0) with VM and container awareness; provides per-second granularity, zero-configuration collectors, and anomaly detection across Linux hosts, KVM, and hypervisor guests.
 
 
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
 
   The de facto open-source dashboarding and visualization platform (AGPL-3.0). Pairs with Prometheus, VictoriaMetrics, InfluxDB, or Zabbix as data sources to build custom virtualization dashboards. Rich alerting, templating, and panel types; requires assembling the data collection layer separately.
 
 
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
 
   Open-source metrics collection and alerting toolkit (Apache-2.0) with exporters for VMware (via `vmware_exporter` or `telegraf`), Hyper-V (via Windows exporter), and KVM/libvirt. The foundation for many self-hosted virtualization monitoring stacks.
 
 
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
 
   High-performance, cost-efficient time-series database (Apache-2.0) compatible with Prometheus; suitable for large-scale virtualization metric retention where Prometheus alone may struggle with cardinality.
 
 
 
-- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
 
   Plugin-driven server agent (MIT) for collecting and reporting metrics, including native input plugins for VMware vSphere, Hyper-V, KVM/libvirt, and Proxmox. Feeds directly into Prometheus, VictoriaMetrics, or InfluxDB.
 
 
 
-- **[Cockpit](https://github.com/cockpit-project/cockpit)** [![GitHub stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social&color=white)](https://github.com/cockpit-project/cockpit/stargazers)  
+- **[Cockpit](https://github.com/cockpit-project/cockpit)** [![GitHub_Stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social&color=white)](https://github.com/cockpit-project/cockpit/stargazers)  
 
   Interactive web-based server administration interface (LGPL-2.1) with `cockpit-machines` for managing and monitoring KVM/libvirt virtual machines, host CPU/memory/disk usage, and storage pools in real time.
 
 
 
-- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
 
   Mature, GPL-licensed monitoring platform with native VMware hypervisor discovery, VM metrics collection, and low-level discovery rules that automatically generate hosts for detected VMs. Supports Hyper-V via WMI/performance counters and KVM via libvirt. Widely deployed in enterprise and homelab environments; requires database backend and server infrastructure .
 
 
 
-- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub_Stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
 
   Auto-discovering PHP/MySQL/SNMP network and infrastructure monitoring system (GPL-3.0) with virtualization support for VMware ESXi, Proxmox, and libvirt/KVM; well-suited for network-adjacent virtualization monitoring.
 
 
 
-- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub_Stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
 
   Comprehensive IT infrastructure monitoring platform (GPL-2.0) with built-in agent-based and API-driven monitoring for VMware ESXi/vSphere, Hyper-V, Proxmox VE, and KVM hosts and guests, including automatic service discovery.
 
 
 
-- **[Icinga 2](https://github.com/Icinga/icinga2)** [![GitHub stars](https://img.shields.io/github/stars/Icinga/icinga2?style=social&color=white)](https://github.com/Icinga/icinga2/stargazers)  
+- **[Icinga 2](https://github.com/Icinga/icinga2)** [![GitHub_Stars](https://img.shields.io/github/stars/Icinga/icinga2?style=social&color=white)](https://github.com/Icinga/icinga2/stargazers)  
 
   Scalable open-source monitoring system (GPL-2.0) with community plugins for VMware vSphere, Hyper-V, and KVM/libvirt health checks, flexible alerting, and distributed monitoring zones.
 
